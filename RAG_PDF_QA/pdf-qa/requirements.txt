@@ -1,7 +1,0 @@
-streamlit==1.69.0
-fastembed==0.10.0
-pypdfium2==5.15.2
-pytesseract==0.3.13
-rank-bm25==0.2.2
-numpy==2.5.3
-requests==2.34.2
